@@ -64,30 +64,29 @@
         </div>
 
         <!-- ADICIONES (categoria 3) -->
-        <h2>ADICIONES</h2>
-        <div class="menu-grid">
+
+        <h2>Adiciones</h2>
+        <div class="adiciones-grid">
             {% for menu in menus %}
-            {% if menu.categoria == 3 %}
-            <div class="menu-item">
-                <div class="img-container">
-                    <img src="{{ url_for('static', filename='uploads/' ~ menu.imagen) }}" alt="{{ menu.titulo }}">
-                </div>
-                <h3>{{ menu.titulo }}</h3>
-                <p>{{ menu.descripcion }}</p>
-                <span class="price">${{ "{:,}".format(menu.precio) }}</span>
-                
-                {% if rol == 2 %}
-                <div class="menu-actions">
-                    <a href="{{ url_for('actualizar_menu', menu_id=menu.id) }}">Actualizar</a>
-                    <form action="{{ url_for('eliminar_menu', menu_id=menu.id) }}" method="POST" style="display:inline;">
-                        <button type="submit">Eliminar</button>
-                    </form>
-                </div>
+                {% if menu.categoria == 3 %}
+                    <div class="adiciones-item">
+                        <h3>{{ menu.titulo }}</h3>
+                        <p>{{ menu.descripcion }}</p>
+                        <span class="price">${{ "{:,}".format(menu.precio) }}</span>
+
+                        {% if rol == 2 %}
+                        <div class="menu-actions">
+                            <a href="{{ url_for('actualizar_menu', menu_id=menu.id) }}">Actualizar</a>
+                            <form action="{{ url_for('eliminar_menu', menu_id=menu.id) }}" method="POST" style="display:inline;">
+                                <button type="submit">Eliminar</button>
+                            </form>
+                        </div>
+                        {% endif %}
+                    </div>
                 {% endif %}
-            </div>
-            {% endif %}
             {% endfor %}
         </div>
+
 
     </main>
 

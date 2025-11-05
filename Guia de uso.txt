@@ -1,4 +1,19 @@
-password databases pythonanywhere y Menu carmentea: ar3p4s-carm3nt34
 
-carmenteaarepas@gmail.com: C4rment34_Are*pas
+===========================
+	EMAIL
+===========================
+arepascarmentea@gmail.com: C4rment34_Are*pas
 
+-------------------------------------------------
+
+===========================
+	Menu, admin
+===========================
+arepascarmentea@gmail.com:ar3p4s-carm3nt34
+
+-------------------------------------------
+
+===========================
+	Pythonanywhere
+===========================
+arepascarmentea@gmail.com:ar3p4s-carm3nt34
